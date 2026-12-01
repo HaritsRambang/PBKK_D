@@ -33,3 +33,16 @@
 
 # Stray temporary clone/workspace folders
 _tmp_repo/
+
+# CodeIgniter 4 / PHP dependencies and runtime artifacts
+**/vendor/
+**/writable/cache/*
+!**/writable/cache/index.html
+**/writable/logs/*
+!**/writable/logs/index.html
+**/writable/session/*
+!**/writable/session/index.html
+**/writable/debugbar/*
+!**/writable/debugbar/index.html
+**/writable/uploads/*
+**/.env

@@ -1,0 +1,196 @@
+<?php
+
+namespace App\Database\Seeds;
+
+use CodeIgniter\Database\Seeder;
+
+class ServisinSeeder extends Seeder
+{
+    public function run()
+    {
+        $now = date('Y-m-d H:i:s');
+
+        $users = [
+            [
+                'nama'       => 'Hendro Wibowo',
+                'username'   => 'admin',
+                'no_hp'      => '081234500001',
+                'password'   => password_hash('admin123', PASSWORD_DEFAULT),
+                'role'       => 'admin',
+                'created_at' => $now,
+                'updated_at' => $now,
+            ],
+            [
+                'nama'       => 'Raka Pratama',
+                'username'   => 'raka',
+                'no_hp'      => '081234560101',
+                'password'   => password_hash('raka123', PASSWORD_DEFAULT),
+                'role'       => 'pelanggan',
+                'created_at' => $now,
+                'updated_at' => $now,
+            ],
+            [
+                'nama'       => 'Nadia Kusuma',
+                'username'   => 'nadia',
+                'no_hp'      => '081234560102',
+                'password'   => password_hash('nadia123', PASSWORD_DEFAULT),
+                'role'       => 'pelanggan',
+                'created_at' => $now,
+                'updated_at' => $now,
+            ],
+        ];
+        $this->db->table('users')->insertBatch($users);
+
+        $layanan = [
+            [
+                'nama_layanan' => 'Ganti Oli & Filter Mesin',
+                'slug'         => 'ganti-oli-filter-mesin',
+                'kategori'     => 'Berkala',
+                'harga'        => 385000,
+                'estimasi_jam' => 1.0,
+                'deskripsi'    => 'Penggantian oli mesin full synthetic 4 liter beserta filter oli dan pemeriksaan 15 titik fluida kendaraan.',
+                'foto'         => null,
+                'is_aktif'     => 1,
+                'created_at'   => $now,
+                'updated_at'   => $now,
+            ],
+            [
+                'nama_layanan' => 'Tune-Up Mesin Injeksi Lengkap',
+                'slug'         => 'tune-up-mesin-injeksi-lengkap',
+                'kategori'     => 'Mesin',
+                'harga'        => 550000,
+                'estimasi_jam' => 2.5,
+                'deskripsi'    => 'Pembersihan throttle body, pengecekan busi, kalibrasi injektor, pemindaian ECU OBD-II, dan penyetelan idle mesin.',
+                'foto'         => null,
+                'is_aktif'     => 1,
+                'created_at'   => $now,
+                'updated_at'   => $now,
+            ],
+            [
+                'nama_layanan' => 'Spooring 3D & Balancing 4 Roda',
+                'slug'         => 'spooring-3d-balancing-4-roda',
+                'kategori'     => 'Kaki-kaki',
+                'harga'        => 290000,
+                'estimasi_jam' => 1.5,
+                'deskripsi'    => 'Penyelarasan sudut roda depan-belakang menggunakan sensor 3D serta penyeimbangan keempat pelek agar kemudi stabil.',
+                'foto'         => null,
+                'is_aktif'     => 1,
+                'created_at'   => $now,
+                'updated_at'   => $now,
+            ],
+            [
+                'nama_layanan' => 'Servis Rem & Kuras Minyak Rem',
+                'slug'         => 'servis-rem-kuras-minyak-rem',
+                'kategori'     => 'Kaki-kaki',
+                'harga'        => 320000,
+                'estimasi_jam' => 1.5,
+                'deskripsi'    => 'Pembersihan kaliper dan kampas rem keempat roda, pelumasan pin kaliper, serta pengurasan minyak rem DOT 4.',
+                'foto'         => null,
+                'is_aktif'     => 1,
+                'created_at'   => $now,
+                'updated_at'   => $now,
+            ],
+            [
+                'nama_layanan' => 'Diagnostik Aki & Alternator',
+                'slug'         => 'diagnostik-aki-alternator',
+                'kategori'     => 'Kelistrikan',
+                'harga'        => 175000,
+                'estimasi_jam' => 1.0,
+                'deskripsi'    => 'Pengujian tegangan pengisian alternator, kapasitas CCA aki, terminal kelistrikan utama, dan pemeriksaan sekring.',
+                'foto'         => null,
+                'is_aktif'     => 1,
+                'created_at'   => $now,
+                'updated_at'   => $now,
+            ],
+            [
+                'nama_layanan' => 'Servis AC & Flushing Freon',
+                'slug'         => 'servis-ac-flushing-freon',
+                'kategori'     => 'Kelistrikan',
+                'harga'        => 420000,
+                'estimasi_jam' => 2.0,
+                'deskripsi'    => 'Pembersihan evaporator tanpa bongkar dashboard, penggantian filter kabin, flushing oli kompresor, dan isi freon R134a.',
+                'foto'         => null,
+                'is_aktif'     => 1,
+                'created_at'   => $now,
+                'updated_at'   => $now,
+            ],
+        ];
+        $this->db->table('layanan')->insertBatch($layanan);
+
+        $bookings = [
+            [
+                'kode_booking'    => 'SRV-20261124-001',
+                'user_id'         => 2,
+                'layanan_id'      => 1,
+                'plat_nomor'      => 'L 1482 AB',
+                'merk_kendaraan'  => 'Honda Brio RS 2022',
+                'tanggal_servis'  => '2026-11-25',
+                'jam_servis'      => '09:00',
+                'keluhan'         => 'Oli sudah tembus 10.000 km, mesin agak kasar saat dingin.',
+                'total_biaya'     => 385000,
+                'status_servis'   => 'selesai',
+                'status_bayar'    => 'lunas',
+                'bukti_bayar'     => null,
+                'nama_mekanik'    => 'Budi Santoso',
+                'catatan_mekanik' => 'Oli & filter diganti, tekanan ban dan air radiator normal.',
+                'created_at'      => $now,
+                'updated_at'      => $now,
+            ],
+            [
+                'kode_booking'    => 'SRV-20261124-002',
+                'user_id'         => 3,
+                'layanan_id'      => 2,
+                'plat_nomor'      => 'L 1920 KL',
+                'merk_kendaraan'  => 'Toyota Avanza Veloz 2021',
+                'tanggal_servis'  => '2026-11-25',
+                'jam_servis'      => '11:00',
+                'keluhan'         => 'Tarikan awal agak berat dan konsumsi BBM lebih boros.',
+                'total_biaya'     => 550000,
+                'status_servis'   => 'dikerjakan',
+                'status_bayar'    => 'lunas',
+                'bukti_bayar'     => null,
+                'nama_mekanik'    => 'Agus Prayitno',
+                'catatan_mekanik' => 'Throttle body sedang dibersihkan, hasil scan OBD aman.',
+                'created_at'      => $now,
+                'updated_at'      => $now,
+            ],
+            [
+                'kode_booking'    => 'SRV-20261124-003',
+                'user_id'         => 2,
+                'layanan_id'      => 3,
+                'plat_nomor'      => 'L 1482 AB',
+                'merk_kendaraan'  => 'Honda Brio RS 2022',
+                'tanggal_servis'  => '2026-11-26',
+                'jam_servis'      => '13:30',
+                'keluhan'         => 'Setir sedikit menarik ke kiri di kecepatan 80 km/jam.',
+                'total_biaya'     => 290000,
+                'status_servis'   => 'menunggu',
+                'status_bayar'    => 'belum_bayar',
+                'bukti_bayar'     => null,
+                'nama_mekanik'    => null,
+                'catatan_mekanik' => null,
+                'created_at'      => $now,
+                'updated_at'      => $now,
+            ],
+            [
+                'kode_booking'    => 'SRV-20261124-004',
+                'user_id'         => 3,
+                'layanan_id'      => 6,
+                'plat_nomor'      => 'W 1755 DR',
+                'merk_kendaraan'  => 'Mitsubishi Xpander 2023',
+                'tanggal_servis'  => '2026-11-27',
+                'jam_servis'      => '10:00',
+                'keluhan'         => 'AC kurang dingin saat siang hari dan bau apek.',
+                'total_biaya'     => 420000,
+                'status_servis'   => 'menunggu',
+                'status_bayar'    => 'belum_bayar',
+                'bukti_bayar'     => null,
+                'nama_mekanik'    => null,
+                'catatan_mekanik' => null,
+                'created_at'      => $now,
+                'updated_at'      => $now,
+            ],
+        ];
+        $this->db->table('bookings')->insertBatch($bookings);
+    }
+}

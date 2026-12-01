@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo SIAKAD">
+  <rect width="64" height="64" rx="14" fill="#2356A8"/>
+  <path d="M32 12L10 23l22 11 22-11-22-11z" fill="#FFFFFF"/>
+  <path d="M18 29v12c0 4.5 6.3 8 14 8s14-3.5 14-8V29l-14 7-14-7z" fill="#D6E4FA"/>
+  <path d="M51 25v14" stroke="#F4B942" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="51" cy="42" r="3.5" fill="#F4B942"/>
+</svg>
