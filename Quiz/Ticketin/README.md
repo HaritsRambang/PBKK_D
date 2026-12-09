@@ -1,3 +1,9 @@
+**Nama:** Leyan Harits Rambang Wicaksana<br>
+**NRP:** 5025231288<br>
+**Kelas:** PBKK D
+
+---
+
 <div align="center">
   <img src="docs/tiketin-overview.svg" alt="TIKETIN — ruang untuk cerita" width="100%">
 
@@ -13,6 +19,10 @@
 </div>
 
 TIKETIN adalah MVP web untuk menemukan acara lokal, memesan tiket, mencatat konfirmasi transfer, menerbitkan QR e-ticket setelah pembayaran diverifikasi, dan melakukan check-in satu kali. Antarmukanya memakai arah visual editorial yang dirancang khusus untuk proyek ini.
+
+## Bentuk implementasi
+
+TIKETIN dibuat sebagai **aplikasi web client-server** yang digunakan melalui browser, bukan aplikasi mobile native. Backend memakai PHP dengan CodeIgniter 4, pola MVC, dan database MySQL/MariaDB; antarmuka menggunakan HTML, CSS, dan JavaScript. Pengguna dapat mencari acara, memesan tiket, mengirim konfirmasi pembayaran simulasi, lalu menggunakan e-ticket QR untuk check-in setelah pembayaran diverifikasi admin.
 
 > **Cakupan demo:** pembayaran masih dikonfirmasi manual—tidak ada transaksi bank sungguhan atau payment gateway. Beberapa kebutuhan lanjutan seperti PDF, email, kamera scanner, dan ekspor laporan belum termasuk MVP.
 
