@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title description">
+  <title id="title">Model data MVP TIKETIN</title>
+  <desc id="description">Diagram tabel utama roles, users, events, categories, ticket categories, bookings, booking items, payments, e-tickets, check-ins, dan event officers.</desc>
+  <rect width="1200" height="650" fill="#f6f4ec"/>
+  <text x="48" y="50" fill="#61745b" font-family="monospace" font-size="12" letter-spacing="3">TIKETIN / RELATIONAL MODEL</text>
+  <text x="48" y="89" fill="#172720" font-family="Arial,sans-serif" font-size="30" font-weight="700">Data transaksi tetap terhubung, stok tetap terjaga.</text>
+  <g fill="none" stroke="#a3ad9a" stroke-width="2">
+    <path d="M183 184h99"/><path d="M384 184h90"/><path d="M567 184h91"/><path d="M750 184h75"/>
+    <path d="M567 208v125h91"/><path d="M750 359h75"/><path d="M932 359h75"/>
+    <path d="M567 208v281h91"/><path d="M750 515h75"/><path d="M932 515h75"/>
+    <path d="M384 208v304h90"/><path d="M183 208v304h90"/>
+    <path d="M750 208v125"/><path d="M932 208v125"/>
+  </g>
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(48 139)"><rect width="135" height="80" rx="4" fill="#172720"/><text x="14" y="28" fill="#d3ef74" font-family="monospace" font-size="12">ROLES</text><text x="14" y="52" fill="#fffefa" font-size="10">id · role_name</text></g>
+    <g transform="translate(282 139)"><rect width="135" height="80" rx="4" fill="#61745b"/><text x="14" y="28" fill="#fffefa" font-family="monospace" font-size="12">USERS</text><text x="14" y="52" fill="#e4edcf" font-size="10">role_id · email</text></g>
+    <g transform="translate(474 139)"><rect width="135" height="80" rx="4" fill="#61745b"/><text x="14" y="28" fill="#fffefa" font-family="monospace" font-size="12">EVENTS</text><text x="14" y="52" fill="#e4edcf" font-size="10">organizer · category</text></g>
+    <g transform="translate(658 139)"><rect width="135" height="80" rx="4" fill="#d3ef74"/><text x="14" y="28" fill="#172720" font-family="monospace" font-size="11">TICKET CATEGORIES</text><text x="14" y="52" fill="#314238" font-size="10">quota · reserved · sold</text></g>
+    <g transform="translate(825 139)"><rect width="135" height="80" rx="4" fill="#e9e9df"/><text x="14" y="28" fill="#172720" font-family="monospace" font-size="12">EVENT CATEGORIES</text><text x="14" y="52" fill="#59645b" font-size="10">event taxonomy</text></g>
+    <g transform="translate(474 319)"><rect width="135" height="80" rx="4" fill="#172720"/><text x="14" y="28" fill="#d3ef74" font-family="monospace" font-size="12">BOOKINGS</text><text x="14" y="52" fill="#fffefa" font-size="10">user · event · total</text></g>
+    <g transform="translate(658 319)"><rect width="135" height="80" rx="4" fill="#e9e9df"/><text x="14" y="28" fill="#172720" font-family="monospace" font-size="12">BOOKING ITEMS</text><text x="14" y="52" fill="#59645b" font-size="10">qty · price snapshot</text></g>
+    <g transform="translate(825 319)"><rect width="135" height="80" rx="4" fill="#e47e61"/><text x="14" y="28" fill="#fffefa" font-family="monospace" font-size="12">PAYMENTS</text><text x="14" y="52" fill="#fff1ea" font-size="10">manual · verified_by</text></g>
+    <g transform="translate(1007 319)"><rect width="145" height="80" rx="4" fill="#61745b"/><text x="14" y="28" fill="#fffefa" font-family="monospace" font-size="12">E-TICKETS</text><text x="14" y="52" fill="#e4edcf" font-size="10">unique QR token</text></g>
+    <g transform="translate(658 475)"><rect width="135" height="80" rx="4" fill="#61745b"/><text x="14" y="28" fill="#fffefa" font-family="monospace" font-size="12">EVENT OFFICERS</text><text x="14" y="52" fill="#e4edcf" font-size="10">assignment</text></g>
+    <g transform="translate(825 475)"><rect width="135" height="80" rx="4" fill="#172720"/><text x="14" y="28" fill="#d3ef74" font-family="monospace" font-size="12">CHECK-INS</text><text x="14" y="52" fill="#fffefa" font-size="10">one ticket · one scan</text></g>
+  </g>
+  <text x="48" y="611" fill="#788078" font-family="monospace" font-size="10" letter-spacing="1">MVP SCHEMA: 11 TABLES · UNIQUE CODES · FOREIGN KEYS · ATOMIC INVENTORY UPDATES</text>
+</svg>

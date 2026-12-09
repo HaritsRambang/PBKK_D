@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title description">
+  <title id="title">Alur booking dan check-in TIKETIN</title>
+  <desc id="description">Customer memilih acara dan tiket, stok direservasi selama 15 menit, admin memverifikasi transfer, sistem menerbitkan QR ticket, dan petugas melakukan check-in satu kali.</desc>
+  <rect width="1200" height="400" fill="#f6f4ec"/>
+  <text x="54" y="57" fill="#61745b" font-family="monospace" font-size="13" letter-spacing="3">TIKETIN / BOOKING TO DOOR</text>
+  <text x="54" y="101" fill="#172720" font-family="Arial,sans-serif" font-size="31" font-weight="700">Satu alur, dari pilih acara sampai check-in.</text>
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(54 157)">
+      <rect width="188" height="151" rx="5" fill="#172720"/>
+      <text x="20" y="32" fill="#d3ef74" font-family="monospace" font-size="11">01 / CUSTOMER</text>
+      <text x="20" y="72" fill="#fffefa" font-size="19" font-weight="700">Pilih acara</text>
+      <text x="20" y="101" fill="#c6cec3" font-size="13">Pilih kategori dan</text>
+      <text x="20" y="121" fill="#c6cec3" font-size="13">jumlah tiket.</text>
+    </g>
+    <g transform="translate(291 157)">
+      <rect width="188" height="151" rx="5" fill="#d3ef74"/>
+      <text x="20" y="32" fill="#41553e" font-family="monospace" font-size="11">02 / INVENTORY</text>
+      <text x="20" y="72" fill="#172720" font-size="19" font-weight="700">Tahan stok</text>
+      <text x="20" y="101" fill="#314238" font-size="13">Transaksi atomik;</text>
+      <text x="20" y="121" fill="#314238" font-size="13">reservasi 15 menit.</text>
+    </g>
+    <g transform="translate(528 157)">
+      <rect width="188" height="151" rx="5" fill="#e9e9df"/>
+      <text x="20" y="32" fill="#61745b" font-family="monospace" font-size="11">03 / PAYMENT</text>
+      <text x="20" y="72" fill="#172720" font-size="19" font-weight="700">Konfirmasi</text>
+      <text x="20" y="101" fill="#59645b" font-size="13">Customer kirim catatan;</text>
+      <text x="20" y="121" fill="#59645b" font-size="13">admin cek manual.</text>
+    </g>
+    <g transform="translate(765 157)">
+      <rect width="188" height="151" rx="5" fill="#61745b"/>
+      <text x="20" y="32" fill="#e4edcf" font-family="monospace" font-size="11">04 / E-TICKET</text>
+      <text x="20" y="72" fill="#fffefa" font-size="19" font-weight="700">Terbitkan QR</text>
+      <text x="20" y="101" fill="#e4edcf" font-size="13">Tiket unik muncul di</text>
+      <text x="20" y="121" fill="#e4edcf" font-size="13">akun customer.</text>
+    </g>
+    <g transform="translate(1002 157)">
+      <rect width="150" height="151" rx="5" fill="#e47e61"/>
+      <text x="17" y="32" fill="#542d21" font-family="monospace" font-size="11">05 / GATE</text>
+      <text x="17" y="72" fill="#fffefa" font-size="19" font-weight="700">Check-in</text>
+      <text x="17" y="101" fill="#fff1ea" font-size="13">Validasi token</text>
+      <text x="17" y="121" fill="#fff1ea" font-size="13">sekali pakai.</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#61745b" stroke-width="2">
+    <path d="M246 230h34"/><path d="M483 230h34"/><path d="M720 230h34"/><path d="M957 230h34"/>
+  </g>
+  <g fill="#61745b">
+    <path d="m279 224 9 6-9 6z"/><path d="m516 224 9 6-9 6z"/><path d="m753 224 9 6-9 6z"/><path d="m990 224 9 6-9 6z"/>
+  </g>
+  <text x="54" y="355" fill="#788078" font-family="monospace" font-size="11" letter-spacing="1">BOOKING KEDALUWARSA → STOK DIKEMBALIKAN · CALLBACK GATEWAY BELUM DIINTEGRASIKAN DI MVP</text>
+</svg>

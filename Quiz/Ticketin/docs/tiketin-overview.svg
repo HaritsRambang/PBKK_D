@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="title description">
+  <title id="title">TIKETIN — ruang untuk cerita</title>
+  <desc id="description">Ilustrasi editorial original untuk aplikasi booking tiket: tiket neon, agenda acara, dan perjalanan dari pilih sampai hadir.</desc>
+  <rect width="1440" height="520" fill="#172720"/>
+  <circle cx="1195" cy="210" r="220" fill="#61745b"/>
+  <circle cx="1195" cy="210" r="163" fill="none" stroke="#a9b5a0" stroke-width="1"/>
+  <circle cx="1195" cy="210" r="119" fill="none" stroke="#a9b5a0" stroke-width="1"/>
+  <path d="M0 428H1440" stroke="#405044" stroke-width="1"/>
+  <text x="84" y="84" fill="#d3ef74" font-family="monospace" font-size="16" letter-spacing="5">TIKETIN / ONLINE EVENT BOOKING</text>
+  <text x="80" y="192" fill="#fffefa" font-family="Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-4">Keluar sebentar.</text>
+  <text x="80" y="278" fill="#d3ef74" font-family="Georgia,serif" font-size="72" font-style="italic" font-weight="700">Pulang bawa cerita.</text>
+  <text x="84" y="333" fill="#c6cec3" font-family="Arial,sans-serif" font-size="20">Acara lokal, booking yang jelas, tiket digital siap di pintu.</text>
+  <rect x="83" y="373" width="250" height="48" rx="3" fill="#d3ef74"/>
+  <text x="105" y="404" fill="#172720" font-family="monospace" font-size="13" letter-spacing="2">BUKA PINTU CERITA →</text>
+  <g transform="translate(1010 63) rotate(7 130 175)">
+    <rect x="0" y="0" width="260" height="350" fill="#d3ef74"/>
+    <circle cx="0" cy="95" r="12" fill="#172720"/>
+    <circle cx="0" cy="255" r="12" fill="#172720"/>
+    <rect x="23" y="25" width="54" height="34" fill="none" stroke="#172720"/>
+    <text x="32" y="39" fill="#172720" font-family="monospace" font-size="8">OPEN</text>
+    <text x="32" y="51" fill="#172720" font-family="monospace" font-size="8">DOORS</text>
+    <path d="M24 79H233" stroke="#71814b"/>
+    <text x="25" y="150" fill="#172720" font-family="Arial,sans-serif" font-size="36" font-weight="700">GOOD</text>
+    <text x="25" y="190" fill="#172720" font-family="Arial,sans-serif" font-size="36" font-weight="700">THINGS</text>
+    <text x="25" y="230" fill="#172720" font-family="Arial,sans-serif" font-size="36" font-weight="700">HAPPEN</text>
+    <text x="25" y="270" fill="#172720" font-family="Arial,sans-serif" font-size="36" font-weight="700">OFFLINE.</text>
+    <text x="25" y="322" fill="#172720" font-family="monospace" font-size="10" letter-spacing="2">JKT / 2026</text>
+  </g>
+  <text x="84" y="478" fill="#a8b2a7" font-family="monospace" font-size="12" letter-spacing="2">TEMUKAN  ·  PESAN  ·  HADIR</text>
+  <text x="1310" y="476" fill="#d3ef74" font-family="monospace" font-size="12">CI4 / MVP</text>
+</svg>
