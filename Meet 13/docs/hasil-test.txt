@@ -1,0 +1,35 @@
+PASS  Tests\Unit\ExampleTest
+
+  ✓ that true is true                                                                                            0.01s
+
+
+
+   PASS  Tests\Feature\BelajarTest
+
+  ✓ beranda memakai view hello world                                                                             0.39s
+
+  ✓ closure mengirim teks                                                                                        0.03s
+
+  ✓ controller mengembalikan view salam                                                                          0.08s
+
+  ✓ nama dari url diteruskan ke view                                                                             0.06s
+
+  ✓ nama dengan spasi diterima                                                                                   0.03s
+
+  ✓ input html ditampilkan sebagai teks                                                                          0.03s
+
+  ✓ parameter wajib dan url tidak dikenal menghasilkan 404                                                       0.10s
+
+  ✓ method post tidak diterima route get                                                                         5.37s
+
+
+
+   PASS  Tests\Feature\ExampleTest
+
+  ✓ the application returns a successful response                                                                0.03s
+
+
+
+  Tests:    10 passed (22 assertions)
+
+  Duration: 6.43s
