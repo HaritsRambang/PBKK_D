@@ -1,0 +1,74 @@
+PASS Public /
+PASS Public /katalog
+PASS Public /tentang
+PASS Public /kontak
+PASS Public /register
+PASS Public /login
+PASS Public /produk/notebook-grid-a5
+PASS Guest redirected to login
+PASS Unknown route 404
+PASS Login pembeli
+PASS Login admin
+PASS Login operator
+PASS Buyer denied admin
+PASS Operator denied /admin/produk
+PASS Operator denied /admin/laporan
+PASS Operator denied /admin/pembayaran
+PASS CSRF missing rejected
+PASS Admin /admin/dashboard
+PASS Admin /admin/produk
+PASS Admin /admin/kategori
+PASS Admin /admin/pembayaran
+PASS Admin /admin/laporan
+PASS Admin /admin/pelanggan
+PASS Admin /admin/ulasan
+PASS Checkout creates order
+PASS Checkout replay rejected
+PASS Payment proof submitted
+PASS Admin can inspect protected proof
+PASS Operator cannot inspect payment proof
+PASS Reject without reason blocked
+PASS Rejection reason visible to buyer
+PASS Shipment without courier and tracking blocked
+PASS Buyer sees shipment tracking
+PASS Shipping timestamp displayed to buyer
+PASS Completed order proof overwrite blocked
+PASS Completed status preserved
+PASS Completion timestamp displayed to buyer
+PASS Order history displayed
+PASS Checkout creates order
+PASS Checkout replay rejected
+PASS Unpaid cancellation works
+PASS Repeated cancellation preserved
+PASS Invalid report date rejected
+PASS Revenue report rendered
+PASS Catalog search works
+PASS Inactive product hidden
+PASS Inactive product excluded from catalog
+PASS Guest filter redirects logged in buyer
+PASS Admin product search works
+PASS Admin product search filters other products
+PASS Reversed report period rejected
+PASS Zero quantity rejected
+PASS Overstock cart rejected
+PASS Login rani
+PASS Buyer cannot read another buyer order
+PASS Buyer cannot read another buyer proof
+PASS Saved addresses displayed
+PASS New address saved and selected
+PASS Saved address isolated by owner
+PASS Used category deletion rejected
+PASS Category rejection preserves products
+PASS Product delete deactivates public listing
+PASS Admin update can restore active product
+PASS Admin inactive-product filter includes inactive item
+PASS Admin inactive-product filter excludes active item
+PASS Checkout creates order
+PASS Checkout replay rejected
+PASS Checkout creates order
+PASS Checkout replay rejected
+PASS Checkout creates order
+PASS Checkout replay rejected
+PASS Checkout creates order
+PASS Checkout replay rejected
+ALL 73 CHECKS PASSED
